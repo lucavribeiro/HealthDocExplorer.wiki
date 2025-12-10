@@ -46,8 +46,7 @@ Os demais arquivos:
 
 # Pipeline de Carregamento dos Dados
 O pipeline a seguir ilustra o formato para poder carregar os dados na base em Neo4j e permitir as consultas em cypher para realizar as buscas semânticas:
-<img width="840" height="498" alt="image" src="https://github.com/user-attachments/assets/e4487220-7bc4-4b22-861e-4bdf43fc3148" />
-
+<img width="840" height="478" alt="image" src="https://github.com/user-attachments/assets/530079ad-bbb8-4e83-8096-b75aeff2df81" />
 
 # Base de Dados
 A base de Grafos em Neo4j permite navegar por nós através de relacionamentos fazendo buscas com a linguagem Cypher.
