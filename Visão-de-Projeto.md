@@ -1,0 +1,1 @@
+Essa seção inclui alguns cenários que ilustram o funcionamento do projeto desenvolvido.
