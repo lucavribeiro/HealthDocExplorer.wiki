@@ -83,49 +83,23 @@ A imagem a seguir ilustra a modelagem que armazena as informações na base:
 
 ## Requisitos Funcionais (RF)
 
-#### RF01
+- RF01: O sistema deve permitir que o usuário realize buscas semânticas a partir de uma palavra-chave fornecida via interface web
 
-O sistema deve permitir que o usuário realize buscas semânticas a partir de uma palavra-chave fornecida via interface web
+- RF02: O sistema deve identificar palavras-chave armazenadas na base de dados que sejam semanticamente semelhantes ao termo buscado pelo usuário, utilizando _embeddings_ vetoriais
 
-#### RF02
+- RF03: O sistema deve retornar documentos associados às palavras-chave semanticamente semelhantes encontradas na base
 
-O sistema deve identificar palavras-chave armazenadas na base de dados que sejam semanticamente semelhantes ao termo buscado pelo usuário, utilizando _embeddings_ vetoriais
+- RF04: O sistema deve permitir que o usuário envie um documento em formato PDF para realizar uma busca por documentos semanticamente relacionados
 
-#### RF03
+- RF05: O sistema deve apresentar os resultados das buscas em uma interface, exibindo a fonte (URL) do documento, o número de páginas, o tópico associado e palavra-chave semelhante identificada
 
-O sistema deve retornar documentos associados às palavras-chave semanticamente semelhantes encontradas na base
-
-#### RF04
-
-O sistema deve permitir que o usuário envie um documento em formato PDF para realizar uma busca por documentos semanticamente relacionados
-
-#### RF05 
-
-O sistema deve apresentar os resultados das buscas em uma interface, exibindo:
-
-- fonte (URL) do documento
-
-- número de páginas do PDF
-
-- tópico associado
-
-- palavra-chave semelhante identificada
-
-#### RF06
-
-O sistema deve permitir que o usuário acesse diretamente o documento original ao clicar no link da fonte disponibilizada nos resultados da busca
+- RF06: O sistema deve permitir que o usuário acesse diretamente o documento original ao clicar no link da fonte disponibilizada nos resultados da busca
 
 ## Requisitos Não Funcionais (RNF)
 
-#### RNF01 
+- RNF01: O sistema deve possuir uma interface simples e intuitiva, permitindo que usuários sem conhecimento técnico aprofundado consigam realizar buscas e interpretar os resultados.
 
-O sistema deve possuir uma interface simples e intuitiva, permitindo que usuários sem conhecimento técnico aprofundado consigam realizar buscas e interpretar os resultados.
+- RNF02: O código deve ser organizado em módulos bem definidos, com nomes autoexplicativos e documentação mínima para facilitar manutenção e evolução
 
-#### RNF02
-
-O código deve ser organizado em módulos bem definidos, com nomes autoexplicativos e documentação mínima para facilitar manutenção e evolução
-
-#### RNF03
-
-As credenciais de acesso ao banco de dados devem ser armazenadas de forma segura por meio de variáveis de ambiente
+- RNF03: As credenciais de acesso ao banco de dados devem ser armazenadas de forma segura por meio de variáveis de ambiente
 
