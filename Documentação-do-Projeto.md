@@ -1,4 +1,4 @@
-# Estrutura
+# Arquitetura
 ``` 
 ├── data
 │   ├── links.txt
@@ -29,7 +29,7 @@ Na pasta data, encontram-se os seguintes arquivos:
 Esses arquivos permitem expandir ou adaptar facilmente a base de dados, possibilitando o uso do sistema em outros domínios além da área da saúde, bastando ajustar os links e os tópicos conforme o novo contexto.
 
 Na pasta notebooks, temos os arquivos jupyter para fazer gerar uma base de dados em Neo4j:
-- get_pdfs.ipynb: arquivo responsável por fazer um Web Scrapping e salvar os documentos PDFs localmente. Esse arquivo gera um outro arquivo (.json) em que são armazenados a fonte e o path do PDF.
+- get_pdfs.ipynb: arquivo responsável por fazer um Web Scraping e salvar os documentos PDFs localmente. Esse arquivo gera um outro arquivo (.json) em que são armazenados a fonte e o path do PDF.
 - pdf_analysis.ipynb: arquivo responsável por fazer a análise dos PDFs, associando cada um a um tópico e a palavras-chave, fazendo uso do arquivo de output do notebook anterior. Esse arquivo gera um outro (.json) em que são armazenados a fonte, o tópico, as palavras-chave e o número de páginas do documento.
 - neo4j_load.ipynb: arquivo responsável por fazer o carregamento dos metadados do PDF em um base de Grafo Neo4j.
 
@@ -103,3 +103,15 @@ A imagem a seguir ilustra a modelagem que armazena as informações na base:
 
 - RNF03: As credenciais de acesso ao banco de dados devem ser armazenadas de forma segura por meio de variáveis de ambiente
 
+# Código
+O projeto foi desenvolvido em Python, devido à grande disponibilidade de bibliotecas bem documentadas e mantidas para a área de ciência de dados que fazem uso de manipulação e análises de texto.
+
+A arquitetura do sistema adota uma abordagem modular, na qual as funcionalidades são distribuídas em arquivos e módulos específicos (como document_utils.py, neo4j_utils.py e search.py). Essa organização favorece a reutilização de código, facilita a manutenção e permite a expansão futura do sistema de forma estruturada.
+
+Foram empregadas técnicas de Processamento de Linguagem Natural (NLP) para a extração automática de texto e palavras-chave a partir de documentos em formato PDF, possibilitando a análise semântica do conteúdo textual.
+
+A similaridade semântica entre termos é calculada por meio de embeddings vetoriais combinados com a similaridade do cosseno, cuja computação é realizada diretamente em consultas Cypher, sem a dependência de bibliotecas avançadas ou extensões específicas do banco de dados.
+
+O armazenamento e a recuperação das informações são realizados utilizando um banco de dados em grafo (Neo4j), explorando sua capacidade de representar e consultar de forma eficiente relações explícitas entre documentos, palavras-chave e tópicos temáticos.
+
+Para a construção da base de dados, foram utilizados notebooks Jupyter com o objetivo de facilitar o acompanhamento de cada etapa do processo, incluindo web scraping, extração de dados dos documentos e o carregamento das informações na instância do Neo4j.
