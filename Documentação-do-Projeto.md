@@ -1,4 +1,4 @@
-# Estrutura do Projeto:
+# Estrutura
 ``` 
 ├── data
 │   ├── links.txt
