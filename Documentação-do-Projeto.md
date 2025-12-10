@@ -44,6 +44,11 @@ Os demais arquivos:
 - .env: arquivo com variáveis de ambiente de conexão com o Neo4j.
 - requirements.txt: arquivo com dependências do projeto.
 
+# Pipeline de Carregamento dos Dados
+O pipeline a seguir ilustra o formato para poder carregar os dados na base em Neo4j e permitir as consultas em cypher para realizar as buscas semânticas:
+<img width="840" height="498" alt="image" src="https://github.com/user-attachments/assets/e4487220-7bc4-4b22-861e-4bdf43fc3148" />
+
+
 # Base de Dados
 A base de Grafos em Neo4j permite navegar por nós através de relacionamentos fazendo buscas com a linguagem Cypher.
 
