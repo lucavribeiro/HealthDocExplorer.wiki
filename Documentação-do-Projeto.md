@@ -52,14 +52,30 @@ O pipeline a seguir ilustra o formato para poder carregar os dados na base em Ne
 # Base de Dados
 A base de Grafos em Neo4j permite navegar por nós através de relacionamentos fazendo buscas com a linguagem Cypher.
 
-Há 3 tipos de nós:
-- Document: com as propriedades source e num_pages
-- Keyword: com as propriedades name e embedding
-- Topic: com a propriedade name
-  
-Há 2 tipos de relacionamentos:
-- HAS_ASSOCIATED_TOPIC: entre nós Document e Topic
-- HAS_KEYWORD: entre nós Document e Keyword
+## Nós
+
+### Document
+São os nós referentes aos metadados dos documentos encontrados. Esses nós possuem duas propriedades:
+- source: link da página em que se encontra o documento
+- num_pages: número de páginas em PDF
+
+### Keyword
+São os nós referentes às palavras-chave dos documentos, as quais auxiliam nas buscas. Possuem duas propriedades:
+- name: termo em linguagem natural
+- embedding: representação vetorial do termo para permitir buscas semânticas
+
+### Topic
+São os nós referentes aos tópicos dos documentos. São os tópicos presentes no arquivo topics.json. Possuem uma propriedade:
+- name: nome do tópico
+
+## Relacionamentos
+
+### HAS_ASSOCIATED_TOPIC
+Representa o relacionamento entre um nó de Document com um nó de Topic
+
+
+### HAS_KEYWORD
+Representa o relacionamento entre um nó de Document com um nó de Keyword
 
 A imagem a seguir ilustra a modelagem que armazena as informações na base:
 <img width="1001" height="414" alt="visualisation" src="https://github.com/user-attachments/assets/2fb9a3c4-142a-4866-85c0-7c2929ab5b15" />
