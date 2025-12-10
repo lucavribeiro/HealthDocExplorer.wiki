@@ -24,10 +24,13 @@ O HealthDocExplorer tem como objetivo permitir a um usuário realizar buscas sem
 
 # Ressalvas
 Este projeto apresenta oportunidades de expansões e de melhorias.
+
 Como oportunidades de melhoria destacam-se:
 - Desenvolvimento mais robusto do Front-End do projeto, incluindo uma disponibilização mais direta dos tópicos presentes na base ou um subgrafo que ilustre o resultado retornado pelas buscas
 - Extração mais eficiente de Tópicos, utilizando ferramentas como Scikit-learn e Bertopic
+
 Como expansões destacam-se:
 - Adicionar mais link de fontes e mais tópicos para poder associar, desenvolvendo uma base mais robusta
 - Usar informações de outros domínios, não necessariamente da área da saúde, bastando fornecer os tópicos e links apropriados
+
 Além disso, o projeto foi desenvolvido fazendo uso de uma instância gratuita do Neo4j. Uma instância profissional poderia liberar melhor capacidade de armazenamento e funcionalidades disponibilizadas somente com recursos premium, como funções de Graph Data Science que permitiriam aprimorar o projeto.
