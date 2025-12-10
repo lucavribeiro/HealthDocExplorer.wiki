@@ -78,3 +78,54 @@ Representa o relacionamento entre um nó de Document com um nó de Keyword
 
 A imagem a seguir ilustra a modelagem que armazena as informações na base:
 <img width="1001" height="414" alt="visualisation" src="https://github.com/user-attachments/assets/2fb9a3c4-142a-4866-85c0-7c2929ab5b15" />
+
+# Requisitos do Sistema
+
+## Requisitos Funcionais (RF)
+
+#### RF01
+
+O sistema deve permitir que o usuário realize buscas semânticas a partir de uma palavra-chave fornecida via interface web
+
+#### RF02
+
+O sistema deve identificar palavras-chave armazenadas na base de dados que sejam semanticamente semelhantes ao termo buscado pelo usuário, utilizando _embeddings_ vetoriais
+
+#### RF03
+
+O sistema deve retornar documentos associados às palavras-chave semanticamente semelhantes encontradas na base
+
+#### RF04
+
+O sistema deve permitir que o usuário envie um documento em formato PDF para realizar uma busca por documentos semanticamente relacionados
+
+#### RF05 
+
+O sistema deve apresentar os resultados das buscas em uma interface, exibindo:
+
+- fonte (URL) do documento
+
+- número de páginas do PDF
+
+- tópico associado
+
+- palavra-chave semelhante identificada
+
+#### RF06
+
+O sistema deve permitir que o usuário acesse diretamente o documento original ao clicar no link da fonte disponibilizada nos resultados da busca
+
+## Requisitos Não Funcionais (RNF)
+
+#### RNF01 
+
+O sistema deve possuir uma interface simples e intuitiva, permitindo que usuários sem conhecimento técnico aprofundado consigam realizar buscas e interpretar os resultados.
+
+#### RNF02
+
+O código deve ser organizado em módulos bem definidos, com nomes autoexplicativos e documentação mínima para facilitar manutenção e evolução
+
+#### RNF03
+
+As credenciais de acesso ao banco de dados devem ser armazenadas de forma segura por meio de variáveis de ambiente
+
