@@ -25,3 +25,13 @@ Para isso, Parmênides acessa o sistema **HealthDocExplorer** e seleciona a opç
 - A palavra-chave associada similar à buscada
 
 Dessa forma, Parmênides consegue identificar rapidamente documentos relevantes e relacionados ao seu tema de estudo, facilitando a ampliação das referências utilizadas em seu projeto acadêmico.
+
+# Cenários Negativos
+
+## Cenário Negativo 1 
+
+Heráclito é um estudante de astronomia que conheceu o projeto **HealthDocExplorer** e desejou testá-lo. O estudante decidiu fazer uma busca por palavra-chave pelo termo "spaceship" e, então, seleciona a opção de "Keyword", digita o termo e pressiona a tecla _Enter_. O sistema faz uma busca pelas palavras-chave similares, porém, como não há documentos na base com esse domínio, nenhum termo foi similar para ser retornado e o sistema exibe a mensagem "No results to display".
+
+## Cenário Negativo 2 
+
+Tales é um doutor em infecções regionais e possui um documento PDF com relatos sobre algumas doenças. Ele deseja encontrar fontes públicas que possam ter relatos similares e utiliza o projeto **HealthDocExplorer**. Ele, então, seleciona a opção "Upload PDF", porém se engana e sobe um outro documento, sobre o mercado financeiro. O sistema extrai as palavras-chave do documento fornecido e faz uma busca pelas palavras-chave similares na base,, porém, como não hpa documento com esse domínio, nenhum termo foi similar para ser retornado e o sistema exibe as palavras-chave extraídas e a mensagem "No results found for the uploaded document".
